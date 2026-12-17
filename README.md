@@ -69,8 +69,8 @@ mpramana@sija:~$ cat profile.md
 
 <!-- Replace YOUR_GITHUB_USERNAME with your actual GitHub username -->
 <div align="center">
-  <img height="170em" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&bg_color=06070b&border_color=1e293b&title_color=3b82f6&icon_color=3b82f6&text_color=e2e8f0" alt="GitHub Stats" />
-  <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&bg_color=06070b&border_color=1e293b&title_color=3b82f6&text_color=e2e8f0" alt="Top Languages" />
+  <img height="170em" src="https://github-readme-stats.vercel.app/api?username=John12x2&show_icons=true&theme=tokyonight&bg_color=06070b&border_color=1e293b&title_color=3b82f6&icon_color=3b82f6&text_color=e2e8f0" alt="GitHub Stats" />
+  <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=John12x2&layout=compact&theme=tokyonight&bg_color=06070b&border_color=1e293b&title_color=3b82f6&text_color=e2e8f0" alt="Top Languages" />
 </div>
 
 ---
