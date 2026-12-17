@@ -23,7 +23,7 @@ mpramana@sija:~$ cat profile.md
 - 🌐 **MTCNA Certified** — experienced with MikroTik routing (Static, OSPF/RIP), NAT, QoS (Simple Queue), basic firewall, FTTX/FTTH, and Proxmox VE virtualization.
 - 💻 **Front-End Focused Full-Stack Developer** — building responsive web apps with **Nuxt**, **Next.js / React**, **Tailwind CSS**, **Laravel**, and **MySQL / MariaDB**.
 - 🧪 Running a personal **Proxmox VE Home Lab** (`pve-homelab`) for MikroTik CHR, Linux VM, and LXC networking experiments.
-- 🚀 Open to **PKL / Internships**, **web development projects**, and **network infrastructure discussions**.
+- 🚀 Open to **Freelances**, **web development projects**, and **network infrastructure discussions**.
 
 ---
 
