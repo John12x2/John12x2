@@ -59,6 +59,7 @@ mpramana@sija:~$ cat profile.md
 
 | Project | Category | Description | Stack | Link |
 | :--- | :--- | :--- | :--- | :--- |
+| **Manago** | Infrastructure & Web Tool | Lightweight, single-binary Proxmox VE web manager for VMs and LXC containers with live SSE dashboard, power controls, snapshots/backups, and `Ctrl+K` command palette. | Go, Svelte 5, TypeScript, Proxmox API | [GitHub](https://github.com/John12x2/manago) |
 | **Home Lab (`pve-homelab`)** | Infrastructure & Virtualization | Personal lab server powered by Proxmox VE (`router-chr`, `linux-vm`, `net-lxc`) for hands-on networking, virtualization, and Linux sysadmin experiments. | Proxmox VE, MikroTik CHR, Linux, Networking | *Self-hosted* |
 | **Neovra — Website Kelas** | Full-Stack Web App | Centralized class portal featuring schedules, announcements, and galleries with a modern responsive UI. | Nuxt, TypeScript, Tailwind CSS, SQL | [neovra.web.id](https://neovra.web.id/) |
 | **E-Book Perpustakaan Ganesha** | Front-End Web App | Digital library front-end for SMK Negeri 2 Depok Sleman to streamline catalog browsing, search, and student access to e-books. | Nuxt, Vue.js, Front-End | [ganesha.stembayo.sch.id](https://ganesha.stembayo.sch.id/) |
