@@ -80,4 +80,4 @@ mpramana@sija:~$ cat profile.md
 
 - 🌐 **Portfolio:** [porto.mpramana.my.id](https://porto.mpramana.my.id/)
 - 📧 **Email:** [muhammadpramana256@gmail.com](mailto:muhammadpramana256@gmail.com)
-- 💬 Open for **PKL / Internships**, **Project Collaborations**, **Web Development**, and **Network Infrastructure** discussions.
+- 💬 Open for **Freelances**, **Project Collaborations**, **Web Development**, and **Network Infrastructure** discussions.
